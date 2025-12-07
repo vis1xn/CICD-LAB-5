@@ -23,5 +23,5 @@ def client():
     with TestClient(app) as c:
         # hand the client to the test
         yield c
-        # --- teardown happens when the 'with' block exits ---
+   
 
